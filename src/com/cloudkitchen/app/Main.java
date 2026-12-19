@@ -1,0 +1,22 @@
+package com.cloudkitchen.app;
+
+import com.cloudkitchen.model.Menu;
+import com.cloudkitchen.model.MenuItem;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        MenuItem burger = new MenuItem(
+                101, "Veg Burger", 120.0, "Burger", true);
+
+        MenuItem pizza = new MenuItem(
+                102, "Pizza", 250.0, "Pizza", true);
+
+        Menu menu = new Menu();
+
+        menu.addItem(burger);
+        menu.addItem(pizza);
+        menu.displayMenu();
+    }
+}
