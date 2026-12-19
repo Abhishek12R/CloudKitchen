@@ -18,5 +18,14 @@ public class Main {
         menu.addItem(burger);
         menu.addItem(pizza);
         menu.displayMenu();
+
+        MenuItem found = menu.findItemById(103);
+
+        if (found != null) {
+            System.out.println("Item Found!");
+            found.displayDetails();
+        } else {
+            System.out.println("Item not found!");
+        }
     }
 }
