@@ -27,5 +27,17 @@ public class Main {
         } else {
             System.out.println("Item not found!");
         }
+
+        //remove
+        boolean removed = menu.removeItemById(102);
+
+        if (removed) {
+            System.out.println("Item removed successfully!");
+        } else {
+            System.out.println("Item not found!");
+        }
+
+        menu.displayMenu();
+
     }
 }

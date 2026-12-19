@@ -1,5 +1,6 @@
 package com.cloudkitchen.model;
 
+import java.util.Iterator;
 import java.util.ArrayList;
 
 public class Menu {
@@ -29,5 +30,25 @@ public class Menu {
         }
 
         return null;
+    }
+
+    //remove the item
+
+    public boolean removeItemById(int id) {
+
+        Iterator<MenuItem> iterator = items.iterator();
+
+        while (iterator.hasNext()) {
+
+            MenuItem item = iterator.next();
+
+            if (item.getItemId() == id) {
+
+                iterator.remove();
+                return true;
+            }
+        }
+
+        return false;
     }
 }
