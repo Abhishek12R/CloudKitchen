@@ -40,21 +40,26 @@ public class MenuItem {
 
     public void displayDetails() {
 
-    System.out.println("Item ID: " + itemId);
-    System.out.println("Item Name: " + itemName);
-    System.out.println("Price: " + price);
-    System.out.println("Category: " + category);
-    System.out.println("Available: " + available);
+        System.out.println("Item ID: " + itemId);
+        System.out.println("Item Name: " + itemName);
+        System.out.println("Price: " + price);
+        System.out.println("Category: " + category);
+        System.out.println("Available: " + available);
 
-}
-public void setPrice(double newPrice) {
-
-    if (newPrice > 0) {
-        this.price = newPrice;
-        System.out.println("Price updated successfully.");
-    } else {
-        System.out.println("Invalid price!");
     }
-}
+
+    public void setPrice(double newPrice) {
+
+        if (newPrice > 0) {
+            this.price = newPrice;
+            System.out.println("Price updated successfully.");
+        } else {
+            System.out.println("Invalid price!");
+        }
+    }
+
+    public void setAvailable(boolean available) {
+        this.available = available;
+    }
 
 }

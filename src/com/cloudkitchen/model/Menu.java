@@ -32,7 +32,7 @@ public class Menu {
         return null;
     }
 
-    //remove the item
+    // remove the item //learn the iterator concept
 
     public boolean removeItemById(int id) {
 
@@ -51,4 +51,19 @@ public class Menu {
 
         return false;
     }
+    // available
+
+    public boolean updateAvailability(int id, boolean status) {
+
+        MenuItem item = findItemById(id);
+
+        if (item != null) {
+
+            item.setAvailable(status);
+            return true;
+        }
+
+        return false;
+    }
+
 }

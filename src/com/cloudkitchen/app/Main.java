@@ -28,7 +28,7 @@ public class Main {
             System.out.println("Item not found!");
         }
 
-        //remove
+        // remove
         boolean removed = menu.removeItemById(102);
 
         if (removed) {
@@ -39,5 +39,20 @@ public class Main {
 
         menu.displayMenu();
 
+        
+    // availabe
+boolean updated = menu.updateAvailability(101, false);
+
+    if(updated)
+    {
+        System.out.println("Availability updated!");
+    }else
+    {
+        System.out.println("Item not found!");
     }
+
+    menu.displayMenu();
+
+    }
+
 }
