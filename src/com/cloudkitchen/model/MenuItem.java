@@ -48,6 +48,10 @@ public class MenuItem {
 
     }
 
+
+
+    //setter methods 
+    
     public void setPrice(double newPrice) {
 
         if (newPrice > 0) {
